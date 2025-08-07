@@ -1,0 +1,5 @@
+<div class="box">
+  <h3>Hello {{ name || 'Bro & Sis' }}!</h3>
+  <input type="text" [(ngModel)]="name" placeholder="Type your name" />
+  <button (click)="sayHello()">Greet</button>
+</div>

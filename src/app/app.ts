@@ -1,12 +1,11 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component } from '@angular/core';
+import { TestUiComponent } from './test-ui/test-ui.component'; // ✅ correct import
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
-  templateUrl: './app.html',
-  styleUrl: './app.scss'
+  standalone: true,
+  imports: [TestUiComponent], // ✅ must match actual component
+  template: `<app-test-ui></app-test-ui>`,
 })
-export class App {
-  protected readonly title = signal('second-test');
-}
+export class AppComponent {}
+
